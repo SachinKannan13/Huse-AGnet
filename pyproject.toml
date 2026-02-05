@@ -1,0 +1,18 @@
+[project]
+name = "canonicalizer"
+version = "0.1.0"
+description = "Canonicalize similar keywords from a CSV column."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "pandas>=2.0.0",
+  "scikit-learn>=1.2.0",
+  "sentence-transformers>=2.2.0",
+  "numpy>=1.23.0",
+]
+
+[project.scripts]
+canonicalize-keywords = "canonicalizer.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
